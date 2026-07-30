@@ -4,3 +4,8 @@ Pillow
 openai
 python-dotenv
 requests
+supabase
+matplotlib
+numpy
+cronitor
+pynacl
